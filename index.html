@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fairland - Experiencias de Lujo</title>
+    <style>
+        :root {
+            --primario: #4a0e2e; /* El bordó del logo */
+            --dorado: #c5a059;
+            --fondo: #fdfaf5;
+            --texto: #222;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--fondo);
+            color: var(--texto);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .flyer-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primario);
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .contacto {
+            margin-top: 30px;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+
+        .btn-ws {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: transform 0.3s;
+        }
+
+        .btn-ws:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="flyer.jpg" alt="Fairland - Próximamente" class="flyer-img">
+
+        <h1>ESTAMOS TRABAJANDO EN ALGO GRANDE</h1>
+        <p>Muy pronto descubrirás una nueva dimensión en electrodomésticos, jacuzzis y muebles de jardín.</p>
+
+        <div class="contacto">
+            <p><strong>Visítanos en:</strong> Av. Fco. Beiro 5600, CABA</p>
+            <p><strong>Consultas:</strong> 011 5263-2340</p>
+            <a href="https://wa.me/5491152632340" class="btn-ws">Contactar por WhatsApp</a>
+        </div>
+    </div>
+
+</body>
+</html>
